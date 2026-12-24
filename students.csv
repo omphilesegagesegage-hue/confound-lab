@@ -1,0 +1,11 @@
+student_id,group,income_tier,test_score
+1,Group_A,High,84
+2,Group_A,High,88
+3,Group_A,High,82
+4,Group_A,High,86
+5,Group_A,Low,61
+6,Group_B,High,85
+7,Group_B,Low,60
+8,Group_B,Low,62
+9,Group_B,Low,58
+10,Group_B,Low,63
